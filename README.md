@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
+  <img src="my.png" width="180" alt="Profile Picture">
 
-<!--
-**Toushou-114514/Toushou-114514** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="title.svg" width="500" alt="Toushou">
+</div>
+---
 
-Here are some ideas to get you started:
+<div align="center">
+  
+## **👋你好我是投手。Hello, I am Toushou.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+我是一位个人开发者。
+
+I am an individual developer.
+
+我来自**中国**。
+
+From **China**.
+
+我把脑子里的想法一点点做成能跑起来的东西。
+
+I gradually transform the ideas in my mind into something that can function in practice.
+> 把想法做成能直接用的东西，比把它留在脑子里有趣多了。
+
+> Making ideas into things that can be used directly is much more fun than keeping them in your head.
+
+---
+## 我在**Github**上的成就。My achievements on **Github**.
+
+[![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FToushou-114514&query=%24.public_repos&label=repos&color=blue&style=for-the-badge)](https://github.com/Toushou-114514?tab=repositories)
+[![Total stars](https://img.shields.io/github/stars/Toushou-114514?style=for-the-badge&logo=github&logoColor=white&color=ffd700)](https://github.com/Toushou-114514?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/Toushou-114514?style=for-the-badge&logo=github&logoColor=white&color=4c1)](https://github.com/Toushou-114514?tab=followers)
+
+
+---
+## **我的网站。My Website**
+<div align="center">
+  <a href="https://www.toushou.top">
+    <img src="clickme.svg" width="300" alt="ClickMe">
+  </a>
+</div>
+
+
+</div>
